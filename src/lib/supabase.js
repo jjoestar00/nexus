@@ -9,6 +9,7 @@ export const friendly=e=>{const m=e?.message||'';
  if(e?.status===429||/rate limit|security purposes/i.test(m))return 'Too many attempts. Please wait a little and try again.';
  if(/fetch|network/i.test(m))return 'Network problem. Check your connection and try again.';
  if(e?.code==='invalid_credentials')return 'Wrong email or password.';
- if(e?.code==='weak_password'||e?.code==='same_password')return m;
+ if(e?.code==='weak_password')return 'Choose a stronger password.';
+ if(e?.code==='same_password')return 'Choose a password different from the old one.';
  return 'Something went wrong. Please try again.';};
 export const validEmail=v=>v.length<=254&&/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v);
