@@ -1,0 +1,5 @@
+import {Logo,links,SectionLink} from '../components/Navbar';
+const social={LinkedIn:'',GitHub:'',Instagram:''}; // add your URLs here
+export function About(){return <section id="about" className="sec"><h2 className="!text-[clamp(36px,7vw,88px)] max-w-[14ch]">WE DON’T FOLLOW THE FUTURE. WE BUILD IT.</h2><p className="mt-8 max-w-xl text-lg text-muted">NEXUS joins design and engineering in one team. We start with the problem people have, prototype early, and use new technology, AI included, where it makes the product better.</p></section>;}
+export function Footer(){return <footer className="sec">
+ <div className="mt-16 flex flex-wrap justify-between gap-6"><Logo/><nav className="flex flex-wrap gap-4 text-muted">{links.map(([n,id])=><SectionLink key={id} id={id}>{n}</SectionLink>)}</nav><p className="flex gap-4 text-muted">{Object.entries(social).map(([n,u])=>u?<a key={n} href={u}>{n}</a>:<span key={n}>{n}</span>)}</p></div><p className="mt-8 text-sm text-muted">© {new Date().getFullYear()} NEXUS</p></footer>;}
