@@ -12,3 +12,6 @@ Import the GitHub repository (framework: Vite), add the two variables above, dep
 Then in Supabase, Authentication → URL Configuration: set the site URL and add `/dashboard` and `/reset-password` as redirect URLs.
 
 `supabase/migrations` records the SQL already applied to the `nexus` project. Do not run it again.
+
+## Demo apps
+`/projects/taskflow`, `/projects/moneytrack`, `/projects/cinescope` (code in `src/demos`). They store data in the browser only, not in Supabase.
